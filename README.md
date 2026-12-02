@@ -65,6 +65,7 @@ The global **Digital Adoption Platform (DAP)** market is estimated at **$1.9 Bil
 | **[UserGuiding](https://userguiding.com/)** | ~$25M Est. Valuation (~$4M ARR) | $174/month (Starter tier, 2,000 MAUs) | 14-day free trial & Support Essentials free plan | No-code product adoption platform with onboarding flows, checklists, and analytics. |
 | **[Inline Manual](https://inlinemanual.com/)** | ~$15M Est. Valuation (~$3M ARR) | $158/month (Standard tier, 250 MAUs) | 14-day free trial | DAP with interactive walkthroughs, tooltips, and knowledge base integration. |
 | **[Nickelled](https://nickelled.com/)** | ~$10M Est. Valuation (~$2M ARR) | $249/month (Premium plan) | 14-day free trial | Lightweight interactive walkthrough software for onboarding and training with analytics. |
+| **[PLG OS](https://www.plgos.com/)** | Early-stage, founder-led | Contact for paid tiers | Free tier available | No-code in-app onboarding checklists, product tours, nudges, surveys and gamification targeted by user behaviour, with per-flow activation and retention analytics. |
 
 ---
 
